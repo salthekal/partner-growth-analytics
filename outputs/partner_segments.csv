@@ -1,0 +1,7 @@
+segment,sellers,gmv_total,gmv_last_3m,avg_review,seller_late_rate,share_of_gmv_pct
+Growing (GMV up 20%+),210,1989288.32,685278.09,4.348,0.04,13.9
+Inactive since before Mar 2018,124,663817.22,0.0,4.173,0.127,4.7
+Lapsed in last 3 months (win back),120,874191.63,0.0,4.145,0.125,6.1
+Quality risk (rating < 3.8 or >15% late handovers),239,2702082.31,637202.95,3.943,0.243,18.9
+Shrinking (GMV down > 30%),284,5159257.59,562780.13,4.267,0.04,36.2
+Stable,236,2877892.85,737980.99,4.333,0.038,20.2
